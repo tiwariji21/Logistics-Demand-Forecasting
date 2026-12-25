@@ -1,0 +1,4 @@
+Scenario,Optimized_Cost_Units
+Baseline,1490.0
+All route costs +10%,1639.0
+S1 capacity reduced to 70,1520.0
